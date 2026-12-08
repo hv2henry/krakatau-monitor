@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source_errors": {},
- "generated_utc": "2026-12-08T03:15:16Z",
- "generated_wib": "08 Des 2026, 10:15 WIB",
+ "generated_utc": "2026-12-08T03:30:14Z",
+ "generated_wib": "08 Des 2026, 10:30 WIB",
  "volcano": {
   "name": "Anak Krakatau",
   "code": "KRA",
@@ -15,8 +15,8 @@
   "level_name": "Level II (Waspada)",
   "source": "MAGMA Indonesia/PVMBG",
   "source_url": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
-  "fetched_utc": "2026-12-08T03:15:32Z",
-  "fetched_wib": "08 Des 2026, 10:15 WIB",
+  "fetched_utc": "2026-12-08T03:30:20Z",
+  "fetched_wib": "08 Des 2026, 10:30 WIB",
   "indonesia_counts": {
    "Normal": 42,
    "Waspada": 24,
@@ -26,22 +26,22 @@
  },
  "activity": {
   "version": "activity/1.0",
-  "state": "quiet",
-  "reason_code": "no_realtime_data",
+  "state": "active",
+  "reason_code": "fresh_vona",
   "reason": {
-   "id": "Tidak ada data real-time dari MAGMA maupun Darwin VAAC—tidak ada episode abu yang berlangsung.",
-   "en": "No real-time data from either MAGMA or Darwin VAAC—no ash episode in progress."
+   "id": "VONA MAGMA terbaru terbit 0.4 jam lalu.",
+   "en": "Latest MAGMA VONA was issued 0.4 h ago."
   },
   "evidence": {
    "vaac_state": "stale",
    "vaac_terminated": null,
    "vaac_age_hours": null,
-   "newest_vona_utc": "2026-11-02 17:00:00 UTC",
-   "vona_age_hours": 850.3,
+   "newest_vona_utc": "2026-12-08 03:08:00 UTC",
+   "vona_age_hours": 0.4,
    "newest_eruption_age_hours": null
   },
-  "since_utc": "2026-11-03T17:00Z",
-  "assessed_utc": "2026-12-08T03:15Z"
+  "since_utc": "2026-12-08T03:30Z",
+  "assessed_utc": "2026-12-08T03:30Z"
  },
  "report": {
   "period": "Senin - 07 Desember 2026 00:00-24:00 WIB",
@@ -58,10 +58,19 @@
   "seismogram_asset": "assets/seismogram.png",
   "source": "MAGMA Indonesia/PVMBG",
   "source_url": "https://magma.esdm.go.id/v1/gunung-api/laporan",
-  "fetched_wib": "08 Des 2026, 10:15 WIB"
+  "fetched_wib": "08 Des 2026, 10:30 WIB"
  },
  "eruptions": [],
  "vona": [
+  {
+   "code": null,
+   "issued_utc": "2026-12-08 03:08:00 UTC",
+   "wib": "08 Des 2026, 10:08 WIB",
+   "text": "Increasing in volcanic activity. Ash-cloud is not observed. Ash-cloud is not observed..",
+   "url": "https://magma.esdm.go.id/v1/vona/23440?signature=da37432947df91c7b17b088ea79638507474331073becf0bdec3f33981d52811",
+   "ash_top_m": null,
+   "ash_top_ft": null
+  },
   {
    "code": "ORANGE",
    "issued_utc": "2026-11-02 17:00:00 UTC",
@@ -97,15 +106,6 @@
    "url": "https://magma.esdm.go.id/v1/vona/22990?signature=fb021481040a5adc71881ece360349f355c3101b903569326c4ec3668bb7639c",
    "ash_top_m": 657,
    "ash_top_ft": 2102
-  },
-  {
-   "code": "ORANGE",
-   "issued_utc": "2026-10-19 23:27:00 UTC",
-   "wib": "20 Okt 2026, 06:27 WIB",
-   "text": "Eruption at 2327 UTC (0627 local). Ash-cloud is not observed. Ash-cloud is not observed..",
-   "url": "https://magma.esdm.go.id/v1/vona/22987?signature=3d4b3db4f3c9a9e23adcb02f48b10a7fc9eb713415fc66a11ff1f56bbdaca0a1",
-   "ash_top_m": null,
-   "ash_top_ft": null
   }
  ],
  "vaac": {
@@ -232,7 +232,7 @@
    "noaa_slot": "2026-12-08 02:10Z",
    "verify_url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Himawari_AHI_Band3_Red_Visible_1km/default/2026-12-08T02:10:00Z/GoogleMapsCompatible_Level7/7/66/101.png"
   },
-  "built_utc": "2026-12-08T03:16:37Z"
+  "built_utc": "2026-12-08T03:31:36Z"
  },
  "official_links": {
   "magma": "https://magma.esdm.go.id",

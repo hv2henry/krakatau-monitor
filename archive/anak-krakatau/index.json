@@ -1,7 +1,6 @@
 {
- "updated": "20261208T1200Z",
+ "updated": "20261208T1800Z",
  "models": [
-  "models/model-20260912T1456Z.json",
   "models/model-20261005T1800Z.json",
   "models/model-20261006T0000Z.json",
   "models/model-20261006T0600Z.json",
@@ -60,10 +59,10 @@
   "models/model-20261103T0600Z.json",
   "models/model-20261103T1200Z.json",
   "models/model-20261208T0600Z.json",
-  "models/model-20261208T1200Z.json"
+  "models/model-20261208T1200Z.json",
+  "models/model-20261208T1800Z.json"
  ],
  "vaac_states": [
-  "vaac/vaac-20261020T0600Z.json",
   "vaac/vaac-20261020T1200Z.json",
   "vaac/vaac-20261020T1800Z.json",
   "vaac/vaac-20261021T0601Z.json",
@@ -102,7 +101,8 @@
   "vaac/vaac-20261103T0600Z.json",
   "vaac/vaac-20261103T1200Z.json",
   "vaac/vaac-20261208T0600Z.json",
-  "vaac/vaac-20261208T1200Z.json"
+  "vaac/vaac-20261208T1200Z.json",
+  "vaac/vaac-20261208T1800Z.json"
  ],
  "vaac_graphics": [
   "vaac/graphic-2026-241.png",

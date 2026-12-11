@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source_errors": {},
- "generated_utc": "2026-12-11T17:00:17Z",
- "generated_wib": "12 Des 2026, 00:00 WIB",
+ "generated_utc": "2026-12-11T17:15:13Z",
+ "generated_wib": "12 Des 2026, 00:15 WIB",
  "volcano": {
   "name": "Anak Krakatau",
   "code": "KRA",
@@ -15,8 +15,8 @@
   "level_name": "Level II (Waspada)",
   "source": "MAGMA Indonesia/PVMBG",
   "source_url": "https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas",
-  "fetched_utc": "2026-12-11T17:00:23Z",
-  "fetched_wib": "12 Des 2026, 00:00 WIB",
+  "fetched_utc": "2026-12-11T17:15:20Z",
+  "fetched_wib": "12 Des 2026, 00:15 WIB",
   "indonesia_counts": {
    "Normal": 42,
    "Waspada": 24,
@@ -37,18 +37,19 @@
    "vaac_terminated": null,
    "vaac_age_hours": null,
    "newest_vona_utc": "2026-12-08 03:08:00 UTC",
-   "vona_age_hours": 85.9,
+   "vona_age_hours": 86.1,
    "newest_eruption_age_hours": null
   },
   "since_utc": "2026-12-09T03:15Z",
-  "assessed_utc": "2026-12-11T17:00Z"
+  "assessed_utc": "2026-12-11T17:15Z"
  },
  "report": {
-  "period": "Kamis - 10 Desember 2026 00:00-24:00 WIB",
-  "author": "Muhammad Dika Nurzaman",
-  "visual": "Gunung api terlihat jelas hingga tertutup Kabut 0-III. Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 10-200 meter dari puncak. Cuaca cerah hingga hujan, angin lemah ke arah barat daya, barat dan barat laut.",
-  "climate": "Cuaca cerah hingga hujan, angin lemah ke arah barat daya, barat dan barat laut. Suhu udara sekitar 25.7-28.5°C. Kelembaban 84-90%.",
+  "period": "Jumat - 11 Desember 2026 00:00-24:00 WIB",
+  "author": "Deny Mardiono, A.Md.",
+  "visual": "Gunung api terlihat jelas hingga tertutup Kabut 0-III. Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 5 meter dari puncak. Cuaca cerah hingga berawan, angin lemah ke arah utara dan barat laut.",
+  "climate": "Cuaca cerah hingga berawan, angin lemah ke arah utara dan barat laut. Suhu udara sekitar 25.3-31°C. Kelembaban 73-91%.",
   "seismic_counts": {
+   "Hembusan": 1,
    "Hybrid/Fase Banyak": 1,
    "Tremor Menerus": 1
   },
@@ -56,7 +57,7 @@
   "seismogram_asset": "assets/seismogram.png",
   "source": "MAGMA Indonesia/PVMBG",
   "source_url": "https://magma.esdm.go.id/v1/gunung-api/laporan",
-  "fetched_wib": "12 Des 2026, 00:00 WIB"
+  "fetched_wib": "12 Des 2026, 00:15 WIB"
  },
  "eruptions": [],
  "vona": [
@@ -230,7 +231,7 @@
    "noaa_slot": "2026-12-11 16:30Z",
    "verify_url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Himawari_AHI_Band13_Clean_Infrared/default/2026-12-11T16:30:00Z/GoogleMapsCompatible_Level6/6/33/50.png"
   },
-  "built_utc": "2026-12-11T17:01:19Z"
+  "built_utc": "2026-12-11T17:16:16Z"
  },
  "official_links": {
   "magma": "https://magma.esdm.go.id",

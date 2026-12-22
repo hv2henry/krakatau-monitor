@@ -445,3 +445,4 @@
 {"t": "2026-12-22T09:00Z", "model_toward": 75.1, "model_unc": 12.1, "vaac_toward": null}
 {"t": "2026-12-22T10:00Z", "model_toward": 75.4, "model_unc": 6.4, "vaac_toward": null}
 {"t": "2026-12-22T11:00Z", "model_toward": 84.0, "model_unc": 60.0, "vaac_toward": null}
+{"t": "2026-12-22T12:00Z", "model_toward": 81.6, "model_unc": 60.0, "vaac_toward": null}
